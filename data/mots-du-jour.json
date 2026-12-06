@@ -1,0 +1,129 @@
+{
+  "mots": [
+    {
+      "mot": "pérenne",
+      "definition": "Qui dure longtemps, qui est fait pour durer.",
+      "exemple": "Nous cherchons un partenariat pérenne, pas une opération ponctuelle."
+    },
+    {
+      "mot": "idoine",
+      "definition": "Qui convient parfaitement à une situation.",
+      "exemple": "Cette salle est idoine pour une conférence de cent personnes."
+    },
+    {
+      "mot": "probant",
+      "definition": "Qui prouve, qui convainc par des résultats.",
+      "exemple": "Les résultats du premier test sont probants : les inscriptions ont doublé."
+    },
+    {
+      "mot": "inhérent",
+      "definition": "Qui fait partie de la nature même de quelque chose.",
+      "exemple": "Les imprévus sont inhérents à l'organisation d'un événement."
+    },
+    {
+      "mot": "prépondérant",
+      "definition": "Qui a plus d'importance, de poids que le reste.",
+      "exemple": "Le prix joue un rôle prépondérant dans le choix de ce client."
+    },
+    {
+      "mot": "circonspect",
+      "definition": "Prudent, qui réfléchit avant d'agir ou de juger.",
+      "exemple": "Le jury est resté circonspect face à nos prévisions de chiffre d'affaires."
+    },
+    {
+      "mot": "éluder",
+      "definition": "Éviter habilement une question ou une difficulté.",
+      "exemple": "Le fournisseur a éludé la question des délais."
+    },
+    {
+      "mot": "entériner",
+      "definition": "Valider officiellement une décision déjà prise.",
+      "exemple": "Le conseil d'administration a entériné le budget du gala."
+    },
+    {
+      "mot": "péremptoire",
+      "definition": "Tranchant, qui n'admet pas la discussion.",
+      "exemple": "Son ton péremptoire a braqué toute l'équipe."
+    },
+    {
+      "mot": "fédérer",
+      "definition": "Rassembler des personnes autour d'un projet commun.",
+      "exemple": "Ce projet a su fédérer trois associations de l'école."
+    },
+    {
+      "mot": "arbitrer",
+      "definition": "Trancher entre plusieurs options, plusieurs intérêts.",
+      "exemple": "Le bureau devra arbitrer entre le salon et le gala."
+    },
+    {
+      "mot": "tergiverser",
+      "definition": "Hésiter, chercher des détours pour éviter de décider.",
+      "exemple": "Le client tergiverse depuis trois semaines sur la signature."
+    },
+    {
+      "mot": "exhaustif",
+      "definition": "Complet, qui traite tous les éléments.",
+      "exemple": "Voici une liste exhaustive des prestataires contactés."
+    },
+    {
+      "mot": "sous-jacent",
+      "definition": "Caché derrière ce qui est visible, mais réel.",
+      "exemple": "Derrière la demande de remise, le problème sous-jacent est la trésorerie."
+    },
+    {
+      "mot": "gageure",
+      "definition": "Projet très difficile, presque impossible. Se prononce « ga-jure ».",
+      "exemple": "Organiser le salon en trois semaines relevait de la gageure."
+    },
+    {
+      "mot": "atermoyer",
+      "definition": "Remettre à plus tard, retarder une décision.",
+      "exemple": "Inutile d'atermoyer : la date limite est vendredi."
+    },
+    {
+      "mot": "corroborer",
+      "definition": "Confirmer une idée ou un témoignage par une nouvelle preuve.",
+      "exemple": "Les chiffres de fréquentation corroborent notre analyse."
+    },
+    {
+      "mot": "étayer",
+      "definition": "Appuyer un argument par des preuves.",
+      "exemple": "Étaye ta proposition avec les résultats de l'an dernier."
+    },
+    {
+      "mot": "juguler",
+      "definition": "Arrêter la progression de quelque chose de négatif.",
+      "exemple": "Nous avons jugulé la hausse des coûts en renégociant le traiteur."
+    },
+    {
+      "mot": "infléchir",
+      "definition": "Modifier légèrement une direction, une tendance.",
+      "exemple": "Ses arguments ont infléchi la position du directeur."
+    },
+    {
+      "mot": "concomitant",
+      "definition": "Qui se produit en même temps qu'autre chose.",
+      "exemple": "La baisse des ventes est concomitante à l'arrivée d'un concurrent."
+    },
+    {
+      "mot": "sibyllin",
+      "definition": "Mystérieux, difficile à comprendre.",
+      "exemple": "Sa réponse sibylline ne nous a pas permis de conclure."
+    },
+    {
+      "mot": "pragmatique",
+      "definition": "Tourné vers l'action concrète et l'efficacité.",
+      "exemple": "Adoptons une approche pragmatique : on teste sur un seul événement."
+    },
+    {
+      "mot": "préconiser",
+      "definition": "Recommander une solution, une méthode.",
+      "exemple": "Je préconise une relance téléphonique plutôt qu'un troisième mail."
+    },
+    {
+      "mot": "patent",
+      "definition": "Évident, que l'on ne peut pas contester.",
+      "exemple": "Le manque de communication est patent dans ce projet."
+    }
+  ]
+}

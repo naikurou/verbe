@@ -1,0 +1,312 @@
+{
+  "parcours": "quotidien",
+  "unites": [
+    {
+      "id": "quo-01",
+      "titre": "Écoute active",
+      "resume": "Questions ouvertes, reformulation, relances (Carl Rogers).",
+      "cartes": [
+        {
+          "titre": "Écouter pour comprendre",
+          "texte": "Le psychologue Carl Rogers a décrit l'écoute active : écouter pour comprendre l'autre, pas pour préparer sa réponse. Tu suspends ton jugement, tu montres ton attention et tu vérifies que tu as bien compris.",
+          "exemple": "Un membre de l'asso se plaint de la charge de travail. Au lieu de répondre « Tout le monde est débordé », tu demandes : « Qu'est-ce qui te pèse le plus en ce moment ? »"
+        },
+        {
+          "titre": "Les trois outils",
+          "texte": "Les questions ouvertes commencent par comment, qu'est-ce que, de quelle façon : elles invitent à développer. La reformulation redit avec tes mots ce que tu as compris : « Si je comprends bien, tu… ». Les relances encouragent à continuer : « C'est-à-dire ? », « Et ensuite ? », ou un simple silence attentif.",
+          "exemple": "« Si je comprends bien, ce n'est pas la quantité de travail qui te gêne, mais le fait d'être prévenu au dernier moment ? »"
+        }
+      ],
+      "questions": [
+        {
+          "id": "quo-01-q1",
+          "type": "qcm",
+          "enonce": "Laquelle est une question ouverte ?",
+          "options": [
+            "Comment s'est passé ton premier rendez-vous client ?",
+            "Ton rendez-vous s'est bien passé ?",
+            "Tu as signé ?",
+            "C'était à 14 h ?"
+          ],
+          "bonne": 0,
+          "explication": "Une question ouverte ne se répond pas par oui ou non : elle invite l'autre à développer."
+        },
+        {
+          "id": "quo-01-q2",
+          "type": "qcm",
+          "enonce": "« Si je comprends bien, tu préférerais être prévenu une semaine avant ? » C'est…",
+          "options": [
+            "Une reformulation",
+            "Une question fermée sans intérêt",
+            "Un jugement",
+            "Une relance agressive"
+          ],
+          "bonne": 0,
+          "explication": "Tu redis avec tes mots ce que tu as compris, pour le vérifier : c'est une reformulation."
+        },
+        {
+          "id": "quo-01-q3",
+          "type": "vrai-faux",
+          "enonce": "Pendant l'écoute active, on prépare sa réponse pendant que l'autre parle.",
+          "reponse": false,
+          "explication": "L'écoute active consiste justement à écouter pour comprendre, pas pour répondre."
+        },
+        {
+          "id": "quo-01-q4",
+          "type": "qcm",
+          "enonce": "Quelle relance encourage l'autre à continuer ?",
+          "options": [
+            "« C'est-à-dire ? »",
+            "« Bon, passons à autre chose. »",
+            "« Moi aussi, ça m'est arrivé. »",
+            "« Tu exagères un peu. »"
+          ],
+          "bonne": 0,
+          "explication": "« C'est-à-dire ? » invite à préciser. Les autres coupent ou ramènent la conversation à toi."
+        },
+        {
+          "id": "quo-01-q5",
+          "type": "libre",
+          "enonce": "Un camarade te dit : « J'en ai marre, je fais tout le boulot dans le projet. » Reformule.",
+          "modele": "« Si je comprends bien, tu as l'impression de porter le projet seul et ça commence à te peser ? »",
+          "criteres": [
+            "Tu redis l'idée avec tes mots",
+            "Tu nommes le ressenti",
+            "Tu termines par une vérification (« c'est ça ? »)",
+            "Aucun conseil ni jugement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quo-02",
+      "titre": "Dire non sans conflit",
+      "resume": "La méthode DESC et le « non positif ».",
+      "cartes": [
+        {
+          "titre": "La méthode DESC",
+          "texte": "DESC aide à exprimer un désaccord sans attaquer. Décrire : les faits, sans jugement. Exprimer : ce que tu ressens. Spécifier : ce que tu demandes concrètement. Conséquences : ce que ça apportera de positif.",
+          "exemple": "« Trois fois ce mois-ci, la salle n'a pas été rangée après la réunion (D). Ça me met en difficulté avec l'administration (E). Je te propose qu'on fasse un tour de rangement à tour de rôle (S). Comme ça, on garde l'accès à la salle (C). »"
+        },
+        {
+          "titre": "Le « non positif »",
+          "texte": "William Ury, chercheur en négociation à Harvard, propose le « non positif » en trois temps. Un oui à ce qui compte pour toi : ta raison. Un non clair. Puis un oui à la relation : une alternative.",
+          "exemple": "« Je tiens à réussir mes partiels (oui). Je ne pourrai donc pas tenir le stand samedi (non). En revanche, je peux préparer les affiches jeudi soir (oui). »"
+        }
+      ],
+      "questions": [
+        {
+          "id": "quo-02-q1",
+          "type": "qcm",
+          "enonce": "Dans DESC, que veut dire le D ?",
+          "options": [
+            "Décrire les faits",
+            "Dénoncer le problème",
+            "Demander des excuses",
+            "Débattre"
+          ],
+          "bonne": 0,
+          "explication": "D comme Décrire : des faits observables, sans jugement ni interprétation."
+        },
+        {
+          "id": "quo-02-q2",
+          "type": "qcm",
+          "enonce": "Laquelle est une description factuelle (le D de DESC) ?",
+          "options": [
+            "Tu es arrivé après 9 h 15 aux trois dernières réunions.",
+            "Tu es toujours en retard.",
+            "Tu te fiches de l'équipe.",
+            "Tu n'es pas sérieux."
+          ],
+          "bonne": 0,
+          "explication": "Elle décrit des faits précis et vérifiables. Les autres sont des jugements ou des généralisations."
+        },
+        {
+          "id": "quo-02-q3",
+          "type": "vrai-faux",
+          "enonce": "Dans le « non positif », on commence par dire ce qui compte pour soi.",
+          "reponse": true,
+          "explication": "Le premier oui exprime ta raison, ce que tu protèges. Le non devient alors logique et moins blessant."
+        },
+        {
+          "id": "quo-02-q4",
+          "type": "qcm",
+          "enonce": "Le dernier « oui » du non positif sert à…",
+          "options": [
+            "Proposer une alternative qui préserve la relation",
+            "Revenir sur son refus",
+            "Se justifier longuement",
+            "Mettre fin à la discussion"
+          ],
+          "bonne": 0,
+          "explication": "Le dernier oui montre que tu tiens à la relation, sans revenir sur ton non."
+        },
+        {
+          "id": "quo-02-q5",
+          "type": "libre",
+          "enonce": "Ton responsable d'asso te demande d'organiser un événement de plus ce mois-ci. Dis non avec la méthode du non positif.",
+          "modele": "« Je tiens à bien réussir le gala, qui me prend déjà tout mon temps ce mois-ci. Je ne pourrai donc pas porter un nouvel événement. En revanche, je peux aider à le préparer le mois prochain. »",
+          "criteres": [
+            "Ta raison (ce qui compte pour toi)",
+            "Un non clair, sans « peut-être »",
+            "Une alternative concrète"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quo-03",
+      "titre": "Raconter une histoire",
+      "resume": "Situation, complication, résolution, leçon.",
+      "cartes": [
+        {
+          "titre": "La structure en quatre temps",
+          "texte": "Une bonne histoire suit quatre temps. Situation : où, quand, qui. Complication : le problème qui arrive. Résolution : ce que tu as fait. Leçon : ce que tu en retiens. C'est la structure idéale en entretien quand on te demande « Racontez-moi une difficulté ».",
+          "exemple": "« Le soir du gala, à 18 h (situation), le DJ annule (complication). J'appelle trois contacts et un membre de l'asso nous dépanne avec son matériel (résolution). Depuis, je prévois toujours un plan B pour chaque prestataire (leçon). »"
+        },
+        {
+          "titre": "Rendre l'histoire vivante",
+          "texte": "Les détails concrets font voir la scène : une heure, un lieu, un chiffre. Le discours direct rend l'histoire vivante : fais parler les personnages au lieu de résumer. Reste court : une minute suffit.",
+          "exemple": "Au lieu de « Le client était mécontent », dis : « Le client m'a regardé et m'a dit : \"Vous avez trois jours, sinon on arrête.\" »"
+        }
+      ],
+      "questions": [
+        {
+          "id": "quo-03-q1",
+          "type": "qcm",
+          "enonce": "Quel est l'ordre de la structure d'une histoire ?",
+          "options": [
+            "Situation, complication, résolution, leçon",
+            "Leçon, situation, résolution, complication",
+            "Complication, leçon, situation, résolution",
+            "Résolution, situation, leçon, complication"
+          ],
+          "bonne": 0,
+          "explication": "On pose le décor, on crée la tension, on la résout, puis on tire la leçon."
+        },
+        {
+          "id": "quo-03-q2",
+          "type": "vrai-faux",
+          "enonce": "Le discours direct rend une histoire plus vivante qu'un résumé.",
+          "reponse": true,
+          "explication": "Faire parler les personnages (« Il m'a dit : \"…\" ») plonge l'auditeur dans la scène."
+        },
+        {
+          "id": "quo-03-q3",
+          "type": "qcm",
+          "enonce": "Quel détail rend l'histoire la plus concrète ?",
+          "options": [
+            "« À 18 h, deux heures avant l'ouverture »",
+            "« À un moment donné »",
+            "« Un jour »",
+            "« Plus tard dans la soirée, je crois »"
+          ],
+          "bonne": 0,
+          "explication": "Une heure précise fait voir la scène et crée la tension."
+        },
+        {
+          "id": "quo-03-q4",
+          "type": "qcm",
+          "enonce": "En entretien, « Parlez-moi d'un échec » : quelle partie ne faut-il surtout pas oublier ?",
+          "options": [
+            "La leçon que tu en as tirée",
+            "Le nom des personnes en cause",
+            "Toutes les étapes en détail",
+            "Une excuse"
+          ],
+          "bonne": 0,
+          "explication": "Le recruteur veut surtout savoir ce que tu as appris : c'est la leçon qui fait la valeur de ton histoire."
+        },
+        {
+          "id": "quo-03-q5",
+          "type": "libre",
+          "enonce": "Raconte en 4 phrases une difficulté vécue dans une asso ou une junior, avec la structure situation, complication, résolution, leçon.",
+          "modele": "« En mars, je coordonnais un salon étudiant de 40 exposants. La veille, le fournisseur de stands nous annonce une livraison incomplète. J'ai appelé l'école et nous avons récupéré des tables de cours pour équiper les stands manquants. Depuis, je fais confirmer chaque livraison par écrit une semaine avant. »",
+          "criteres": [
+            "Une situation datée et située",
+            "Un vrai problème",
+            "Ton action personnelle",
+            "Une leçon concrète"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quo-04",
+      "titre": "Communication non violente",
+      "resume": "Observation, sentiment, besoin, demande (Rosenberg).",
+      "cartes": [
+        {
+          "titre": "Les quatre étapes",
+          "texte": "Marshall Rosenberg a créé la communication non violente (CNV). Observation : ce qui s'est passé, sans jugement. Sentiment : ce que tu ressens. Besoin : ce qui est important pour toi. Demande : une action concrète, formulée positivement, que l'autre peut accepter ou refuser.",
+          "exemple": "« Quand je vois le compte rendu arriver le lendemain de l'échéance (O), je ressens de l'inquiétude (S), parce que j'ai besoin de pouvoir compter sur le planning (B). Est-ce que tu pourrais me prévenir dès que tu sais qu'il y aura du retard ? (D) »"
+        },
+        {
+          "titre": "Les pièges",
+          "texte": "« J'ai le sentiment que tu te moques de moi » n'est pas un sentiment : c'est un jugement déguisé. Un vrai sentiment se dit avec un mot comme inquiétude, déception, frustration, soulagement. Une demande n'est pas un ordre : si un refus n'est pas possible, c'est une exigence.",
+          "exemple": "Jugement déguisé : « Je sens que tu ne t'impliques pas. » Sentiment réel : « Je ressens du découragement. »"
+        }
+      ],
+      "questions": [
+        {
+          "id": "quo-04-q1",
+          "type": "qcm",
+          "enonce": "Laquelle est une observation (sans jugement) ?",
+          "options": [
+            "Tu as répondu à mon mail quatre jours après.",
+            "Tu ne réponds jamais.",
+            "Tu es désorganisé.",
+            "Tu te fiches de mes messages."
+          ],
+          "bonne": 0,
+          "explication": "Elle décrit un fait précis. Les autres sont des généralisations ou des interprétations."
+        },
+        {
+          "id": "quo-04-q2",
+          "type": "qcm",
+          "enonce": "Lequel exprime un vrai sentiment ?",
+          "options": [
+            "Je ressens de l'inquiétude.",
+            "J'ai l'impression que tu m'ignores.",
+            "Je sens que tu n'es pas fiable.",
+            "Je trouve que tu exagères."
+          ],
+          "bonne": 0,
+          "explication": "« Inquiétude » décrit un état intérieur. Les autres phrases jugent l'autre."
+        },
+        {
+          "id": "quo-04-q3",
+          "type": "vrai-faux",
+          "enonce": "En CNV, une demande doit pouvoir être refusée.",
+          "reponse": true,
+          "explication": "Si l'autre ne peut pas dire non, ce n'est plus une demande mais une exigence."
+        },
+        {
+          "id": "quo-04-q4",
+          "type": "qcm",
+          "enonce": "Quelle demande respecte la CNV ?",
+          "options": [
+            "Pourrais-tu m'envoyer le fichier avant jeudi midi ?",
+            "Arrête d'être en retard.",
+            "Fais un effort.",
+            "Il faudrait que tu changes."
+          ],
+          "bonne": 0,
+          "explication": "Elle est concrète, positive et réalisable. Les autres sont vagues ou formulées comme des reproches."
+        },
+        {
+          "id": "quo-04-q5",
+          "type": "libre",
+          "enonce": "Un membre de ton équipe arrive en retard à chaque réunion. Formule ta remarque en CNV.",
+          "modele": "« Lors des trois dernières réunions, tu es arrivé après le début (O). Je ressens de la frustration (S), car j'ai besoin que tout le monde ait les mêmes informations (B). Est-ce que tu serais d'accord pour me prévenir quand tu sais que tu seras en retard ? (D) »",
+          "criteres": [
+            "Une observation factuelle",
+            "Un vrai sentiment",
+            "Un besoin",
+            "Une demande concrète et refusable"
+          ]
+        }
+      ]
+    }
+  ]
+}

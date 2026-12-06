@@ -1,0 +1,406 @@
+{
+  "parcours": "rhetorique",
+  "unites": [
+    {
+      "id": "rhe-01",
+      "titre": "Ethos, pathos, logos",
+      "resume": "Les 3 preuves d'Aristote et le bon dosage dans un pitch.",
+      "cartes": [
+        {
+          "titre": "Trois façons de convaincre",
+          "texte": "Aristote distingue trois preuves. L'ethos, c'est ta crédibilité : pourquoi t'écouter. Le logos, ce sont tes arguments : chiffres, faits, raisonnement. Le pathos, c'est l'émotion que tu fais naître chez l'auditoire.",
+          "exemple": "« J'organise les événements de la junior depuis deux ans » (ethos). « Notre dernier afterwork a réuni 120 personnes » (logos). « Imagine ta promo entière réunie pour la dernière fois » (pathos)."
+        },
+        {
+          "titre": "Le bon ordre dans un pitch",
+          "texte": "Commence par l'ethos : on n'écoute pas les arguments de quelqu'un qu'on ne juge pas crédible. Enchaîne avec le logos pour prouver. Termine par le pathos pour donner envie d'agir. Trop de pathos sans logos sonne comme de la manipulation.",
+          "exemple": "Pitch à un sponsor : qui tu es et ce que l'asso a déjà réalisé, puis les chiffres de visibilité, puis l'image de son logo devant 300 étudiants."
+        },
+        {
+          "titre": "Le bon dosage",
+          "texte": "Le dosage dépend de ton public. Un acheteur ou un jury technique attend surtout du logos. Une assemblée d'étudiants à mobiliser réagit davantage au pathos. L'ethos, lui, est toujours nécessaire : sans crédibilité, le reste tombe.",
+          "exemple": "Devant le bureau des élèves : une anecdote qui touche (pathos). Devant le responsable achats d'une PME : un tableau de coûts (logos)."
+        }
+      ],
+      "questions": [
+        {
+          "id": "rhe-01-q1",
+          "type": "qcm",
+          "enonce": "« Notre dernier gala a réuni 300 étudiants, avec 92 % de satisfaction. » Quelle preuve est utilisée ?",
+          "options": [
+            "Le logos",
+            "L'ethos",
+            "Le pathos",
+            "Aucune des trois"
+          ],
+          "bonne": 0,
+          "explication": "Des chiffres et des faits vérifiables relèvent du logos, la preuve par le raisonnement."
+        },
+        {
+          "id": "rhe-01-q2",
+          "type": "vrai-faux",
+          "enonce": "Dans un pitch, il vaut mieux commencer par l'émotion (pathos) pour capter l'attention avant de se présenter.",
+          "reponse": false,
+          "explication": "L'ordre conseillé est ethos, puis logos, puis pathos : on établit d'abord sa crédibilité, sinon les arguments et l'émotion portent moins."
+        },
+        {
+          "id": "rhe-01-q3",
+          "type": "qcm",
+          "enonce": "« Pense aux premières années qui n'auront pas de soirée d'intégration si personne ne s'engage. » C'est surtout…",
+          "options": [
+            "Du pathos",
+            "Du logos",
+            "De l'ethos",
+            "Une prétérition"
+          ],
+          "bonne": 0,
+          "explication": "La phrase cherche à faire ressentir quelque chose (regret, solidarité) : c'est un appel à l'émotion, donc du pathos."
+        },
+        {
+          "id": "rhe-01-q4",
+          "type": "qcm",
+          "enonce": "Tu présentes ton offre au responsable achats d'une PME. Quelle preuve doit dominer ?",
+          "options": [
+            "Le logos : coûts, délais, résultats",
+            "Le pathos : une belle histoire",
+            "Aucune, il faut rester neutre",
+            "L'ethos seul : ton titre suffit"
+          ],
+          "bonne": 0,
+          "explication": "Un acheteur décide sur des critères rationnels. L'ethos reste utile en ouverture, mais le cœur du discours doit être factuel."
+        },
+        {
+          "id": "rhe-01-q5",
+          "type": "libre",
+          "enonce": "Écris une phrase d'ethos pour te présenter à une entreprise que tu démarches pour la junior.",
+          "modele": "« Je suis responsable événementiel de la junior entreprise de mon école, et j'ai organisé quatre événements pour des entreprises partenaires cette année. »",
+          "criteres": [
+            "Ton rôle précis",
+            "Une réalisation concrète et chiffrée",
+            "Pas de superlatif vague (« le meilleur », « super motivé »)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rhe-02",
+      "titre": "Les 5 canons de Cicéron",
+      "resume": "Inventio, dispositio, elocutio, memoria, actio.",
+      "cartes": [
+        {
+          "titre": "Les cinq étapes d'un discours",
+          "texte": "La rhétorique latine découpe la préparation en cinq étapes. Inventio : trouver quoi dire. Dispositio : mettre ces idées dans le bon ordre. Elocutio : choisir les mots et le style. Memoria : retenir son discours. Actio : le prononcer, avec la voix et le corps.",
+          "exemple": "Pour une soutenance : tu listes tes arguments (inventio), tu fais ton plan (dispositio), tu soignes tes phrases (elocutio), tu répètes (memoria), tu présentes (actio)."
+        },
+        {
+          "titre": "Mémoriser intelligemment",
+          "texte": "N'apprends pas ton texte par cœur : au moindre trou, tout s'effondre et tu récites au lieu de parler. Retiens le plan, et apprends mot pour mot seulement ta première et ta dernière phrase. Ce sont les moments où le stress est le plus fort et où l'impact compte le plus.",
+          "exemple": "Pour un pitch de 3 minutes : une phrase d'ouverture apprise, trois mots-clés pour le plan, une phrase de conclusion apprise. Le reste, tu le dis avec tes mots."
+        }
+      ],
+      "questions": [
+        {
+          "id": "rhe-02-q1",
+          "type": "qcm",
+          "enonce": "Choisir l'ordre de tes arguments correspond à quel canon ?",
+          "options": [
+            "La dispositio",
+            "L'inventio",
+            "L'elocutio",
+            "L'actio"
+          ],
+          "bonne": 0,
+          "explication": "La dispositio, c'est l'organisation : le plan et l'ordre des idées."
+        },
+        {
+          "id": "rhe-02-q2",
+          "type": "qcm",
+          "enonce": "Travailler ton intonation, tes gestes et ton regard relève de…",
+          "options": [
+            "L'actio",
+            "La memoria",
+            "L'elocutio",
+            "La dispositio"
+          ],
+          "bonne": 0,
+          "explication": "L'actio est la mise en voix et en corps du discours, au moment où tu le prononces."
+        },
+        {
+          "id": "rhe-02-q3",
+          "type": "vrai-faux",
+          "enonce": "Pour un oral important, le mieux est d'apprendre tout son texte par cœur.",
+          "reponse": false,
+          "explication": "Le par-cœur intégral rend rigide et fragile. Retiens le plan, l'ouverture et la conclusion, puis parle avec tes mots."
+        },
+        {
+          "id": "rhe-02-q4",
+          "type": "qcm",
+          "enonce": "Chercher des exemples et des chiffres pour appuyer ton idée, c'est…",
+          "options": [
+            "L'inventio",
+            "La dispositio",
+            "La memoria",
+            "L'actio"
+          ],
+          "bonne": 0,
+          "explication": "L'inventio est la recherche de la matière du discours : idées, arguments, exemples."
+        },
+        {
+          "id": "rhe-02-q5",
+          "type": "libre",
+          "enonce": "Tu dois présenter le bilan de ton événement en 2 minutes. Que mémorises-tu exactement ?",
+          "modele": "La phrase d'ouverture mot pour mot, les trois parties du plan sous forme de mots-clés (chiffres, réussites, axes d'amélioration), et la phrase de conclusion mot pour mot.",
+          "criteres": [
+            "L'ouverture apprise",
+            "Le plan en mots-clés, pas le texte",
+            "La conclusion apprise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rhe-03",
+      "titre": "Structurer en 30 secondes",
+      "resume": "PREP, règle de trois, problème-solution-bénéfice.",
+      "cartes": [
+        {
+          "titre": "La méthode PREP",
+          "texte": "Pour répondre clairement à une question, même sans préparation : Point (ta position en une phrase), Raison (pourquoi), Exemple (un cas concret), Point (tu reformules ta position). C'est court, clair et facile à suivre.",
+          "exemple": "« Je pense qu'il faut décaler le gala (P). La moitié de la promo est en partiels cette semaine-là (R). L'an dernier, on a eu 40 % de désistements pour la même raison (E). Décalons-le d'une semaine (P). »"
+        },
+        {
+          "titre": "La règle de trois",
+          "texte": "Trois éléments, c'est le chiffre que l'oreille retient le mieux. Deux semblent incomplets, quatre se perdent. Annonce trois raisons, trois étapes ou trois bénéfices, et ton discours paraît structuré.",
+          "exemple": "« Ce partenariat vous apporte trois choses : de la visibilité, des contacts avec de futurs ingénieurs et une image d'entreprise engagée. »"
+        },
+        {
+          "titre": "Problème, solution, bénéfice",
+          "texte": "Pour vendre une idée : décris le problème que vit ton interlocuteur, propose ta solution, puis montre ce qu'il y gagne concrètement. Le bénéfice doit parler de lui, pas de toi.",
+          "exemple": "« Vos stagiaires arrivent sans connaître l'entreprise (problème). Nous organisons une soirée de présentation sur le campus (solution). Vous recrutez des profils déjà motivés par votre activité (bénéfice). »"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rhe-03-q1",
+          "type": "qcm",
+          "enonce": "Dans la méthode PREP, que signifie le E ?",
+          "options": [
+            "Exemple",
+            "Explication",
+            "Émotion",
+            "Enjeu"
+          ],
+          "bonne": 0,
+          "explication": "PREP : Point, Raison, Exemple, Point. L'exemple rend ton argument concret et crédible."
+        },
+        {
+          "id": "rhe-03-q2",
+          "type": "vrai-faux",
+          "enonce": "Avec la méthode PREP, on termine en répétant sa position de départ.",
+          "reponse": true,
+          "explication": "Le dernier P reprend ton point de départ : l'auditeur repart avec ton message clairement en tête."
+        },
+        {
+          "id": "rhe-03-q3",
+          "type": "qcm",
+          "enonce": "Pourquoi annoncer trois arguments plutôt que cinq ?",
+          "options": [
+            "Trois éléments se retiennent bien et donnent une impression de structure",
+            "Parce que cinq arguments sont interdits en rhétorique",
+            "Parce que c'est plus long à dire",
+            "Pour cacher qu'on manque d'idées"
+          ],
+          "bonne": 0,
+          "explication": "La règle de trois s'appuie sur la mémoire de l'auditeur : au-delà de trois, l'attention décroche."
+        },
+        {
+          "id": "rhe-03-q4",
+          "type": "qcm",
+          "enonce": "Dans « problème, solution, bénéfice », le bénéfice doit surtout parler…",
+          "options": [
+            "De ce que gagne ton interlocuteur",
+            "De tes qualités",
+            "Du prix",
+            "De ton organisation interne"
+          ],
+          "bonne": 0,
+          "explication": "Le bénéfice répond à la question que se pose l'autre : « Qu'est-ce que j'y gagne ? »"
+        },
+        {
+          "id": "rhe-03-q5",
+          "type": "libre",
+          "enonce": "Ton responsable te demande à l'improviste : « Faut-il relancer ce client cette semaine ? » Réponds avec la méthode PREP.",
+          "modele": "« Oui, relançons-le cette semaine (P). Il a reçu notre devis il y a dix jours et son budget se décide à la fin du mois (R). Le mois dernier, une relance au bon moment nous a fait signer un client similaire (E). Je l'appelle donc jeudi (P). »",
+          "criteres": [
+            "Une position claire dès la première phrase",
+            "Une raison",
+            "Un exemple concret",
+            "Une conclusion qui reprend la position"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rhe-04",
+      "titre": "Figures de style utiles",
+      "resume": "Anaphore, antithèse, chiasme, question rhétorique, prétérition.",
+      "cartes": [
+        {
+          "titre": "Anaphore et antithèse",
+          "texte": "L'anaphore répète le même mot ou groupe de mots en début de phrases successives : elle crée un rythme et martèle une idée. L'antithèse rapproche deux idées opposées pour faire ressortir un contraste.",
+          "exemple": "Anaphore : « Nous voulons un gala accessible. Nous voulons un gala responsable. Nous voulons un gala inoubliable. » Antithèse : « Peu de moyens, mais beaucoup d'ambition. »"
+        },
+        {
+          "titre": "Chiasme et question rhétorique",
+          "texte": "Le chiasme croise deux groupes de mots selon une structure AB / BA : la phrase se retient facilement. La question rhétorique est posée sans attendre de réponse, parce que la réponse est évidente : elle implique l'auditoire.",
+          "exemple": "Chiasme : « Il faut manger pour vivre, et non vivre pour manger. » Question rhétorique : « Qui ici n'a jamais raté une soirée faute d'information ? »"
+        },
+        {
+          "titre": "La prétérition",
+          "texte": "La prétérition consiste à dire qu'on ne va pas parler de quelque chose… tout en en parlant. Elle attire l'attention sur un point en ayant l'air de le laisser de côté. À utiliser avec légèreté, sinon elle paraît hypocrite.",
+          "exemple": "« Je ne reviendrai pas sur le retard du traiteur l'an dernier. Cette année, nous avons changé de prestataire. »"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rhe-04-q1",
+          "type": "qcm",
+          "enonce": "« Avec vous, nous allons plus loin. Avec vous, nous allons plus vite. Avec vous, nous allons ensemble. » Quelle figure ?",
+          "options": [
+            "Une anaphore",
+            "Un chiasme",
+            "Une prétérition",
+            "Une antithèse"
+          ],
+          "bonne": 0,
+          "explication": "La répétition de « Avec vous » en tête de chaque phrase est une anaphore."
+        },
+        {
+          "id": "rhe-04-q2",
+          "type": "qcm",
+          "enonce": "« Je ne parlerai pas de nos excellents résultats de l'an dernier. » Quelle figure ?",
+          "options": [
+            "Une prétérition",
+            "Une question rhétorique",
+            "Une anaphore",
+            "Un chiasme"
+          ],
+          "bonne": 0,
+          "explication": "On annonce qu'on ne va pas en parler, mais on en parle quand même : c'est une prétérition."
+        },
+        {
+          "id": "rhe-04-q3",
+          "type": "vrai-faux",
+          "enonce": "« Un pour tous, tous pour un » est un chiasme.",
+          "reponse": true,
+          "explication": "La structure est croisée : un / tous, puis tous / un. C'est la forme AB / BA du chiasme."
+        },
+        {
+          "id": "rhe-04-q4",
+          "type": "qcm",
+          "enonce": "« Petit budget, grandes idées. » Quelle figure ?",
+          "options": [
+            "Une antithèse",
+            "Une anaphore",
+            "Une prétérition",
+            "Une question rhétorique"
+          ],
+          "bonne": 0,
+          "explication": "L'opposition petit / grand met en valeur le contraste : c'est une antithèse."
+        },
+        {
+          "id": "rhe-04-q5",
+          "type": "libre",
+          "enonce": "Écris une question rhétorique pour ouvrir une présentation qui recrute des bénévoles pour l'asso.",
+          "modele": "« Qui ici n'a jamais profité d'un événement organisé par d'autres étudiants ? »",
+          "criteres": [
+            "Une vraie question, mais sans réponse attendue",
+            "La réponse évidente sert ton message",
+            "Elle implique directement le public"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rhe-05",
+      "titre": "Voix et corps",
+      "resume": "Silences, débit, regard, ancrage, tics à chasser.",
+      "cartes": [
+        {
+          "titre": "Le silence plutôt que « euh »",
+          "texte": "Quand tu cherches tes mots, tais-toi une seconde au lieu de dire « euh ». Pour toi, le silence paraît long ; pour le public, il paraît réfléchi. Une pause avant une idée importante la met aussi en valeur.",
+          "exemple": "« Notre objectif cette année… [pause] … 500 participants. » La pause crée de l'attente."
+        },
+        {
+          "titre": "Débit, regard, ancrage",
+          "texte": "Sous le stress, on parle trop vite : ralentis volontairement. Regarde une personne par phrase, puis passe à une autre : chacun se sent concerné. Ancre-toi : pieds à largeur d'épaules, poids réparti, sans te balancer.",
+          "exemple": "Devant un jury de trois personnes : une phrase pour le premier, la suivante pour le deuxième, et ainsi de suite."
+        },
+        {
+          "titre": "Les tics à chasser",
+          "texte": "« Du coup », « en fait », « voilà », « genre », « quelque part » : ces mots ne servent à rien et donnent une impression de flou. Enregistre-toi une fois pour repérer les tiens. Remplace-les par un silence ou par un vrai connecteur.",
+          "exemple": "« Du coup, en fait, le projet a pris du retard » devient « Le projet a donc pris du retard. »"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rhe-05-q1",
+          "type": "qcm",
+          "enonce": "Tu cherches ton idée en plein oral. Que fais-tu ?",
+          "options": [
+            "Je marque un silence",
+            "Je dis « euh » pour ne pas laisser de blanc",
+            "Je m'excuse",
+            "Je parle plus vite"
+          ],
+          "bonne": 0,
+          "explication": "Le silence passe pour de la réflexion, alors que le « euh » trahit l'hésitation."
+        },
+        {
+          "id": "rhe-05-q2",
+          "type": "vrai-faux",
+          "enonce": "Regarder un point fixe au fond de la salle est la meilleure façon de capter son public.",
+          "reponse": false,
+          "explication": "Le public sent qu'on ne lui parle pas. Regarde une personne par phrase, en changeant de personne régulièrement."
+        },
+        {
+          "id": "rhe-05-q3",
+          "type": "qcm",
+          "enonce": "Lequel de ces mots est un tic de langage à éviter à l'oral pro ?",
+          "options": [
+            "Du coup",
+            "Par conséquent",
+            "Toutefois",
+            "Notamment"
+          ],
+          "bonne": 0,
+          "explication": "« Du coup » est un tic familier. Les trois autres sont des connecteurs logiques précis."
+        },
+        {
+          "id": "rhe-05-q4",
+          "type": "qcm",
+          "enonce": "Sous le stress, la plupart des gens…",
+          "options": [
+            "Parlent trop vite",
+            "Parlent trop lentement",
+            "Font trop de pauses",
+            "Regardent trop leur public"
+          ],
+          "bonne": 0,
+          "explication": "Le stress accélère le débit. Il faut volontairement ralentir et faire des pauses."
+        },
+        {
+          "id": "rhe-05-q5",
+          "type": "libre",
+          "enonce": "Réécris sans tics : « Du coup, en fait, on a genre doublé les inscriptions, voilà. »",
+          "modele": "« Nous avons doublé les inscriptions. »",
+          "criteres": [
+            "Plus de « du coup », « en fait », « genre », « voilà »",
+            "Le fait est énoncé directement",
+            "« Nous » plutôt que « on » à l'oral pro"
+          ]
+        }
+      ]
+    }
+  ]
+}

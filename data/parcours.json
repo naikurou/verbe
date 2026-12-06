@@ -1,0 +1,40 @@
+{
+  "parcours": [
+    {
+      "id": "rhetorique",
+      "titre": "Rhétorique",
+      "titreCourt": "Rhétorique",
+      "description": "Convaincre et captiver à l'oral",
+      "couleur": "#f2542d",
+      "onglet": "apprendre",
+      "fichier": "rhetorique.json"
+    },
+    {
+      "id": "registre",
+      "titre": "Registre pro et soutenu",
+      "titreCourt": "Registre pro",
+      "description": "Parler et écrire comme un pro",
+      "couleur": "#2f5bea",
+      "onglet": "apprendre",
+      "fichier": "registre.json"
+    },
+    {
+      "id": "quotidien",
+      "titre": "Quotidien",
+      "titreCourt": "Quotidien",
+      "description": "Écouter, dire non, raconter",
+      "couleur": "#0f9d94",
+      "onglet": "apprendre",
+      "fichier": "quotidien.json"
+    },
+    {
+      "id": "negociation",
+      "titre": "Négociation",
+      "titreCourt": "Négociation",
+      "description": "Préparer, ancrer, conclure",
+      "couleur": "#ffb020",
+      "onglet": "nego",
+      "fichier": "negociation.json"
+    }
+  ]
+}

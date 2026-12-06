@@ -1,0 +1,184 @@
+{
+  "entrees": [
+    {
+      "id": "bia-01",
+      "type": "biais",
+      "nom": "Ancrage",
+      "definition": "Le premier chiffre entendu influence tous les jugements qui suivent, même s'il est arbitraire.",
+      "enNego": "L'autre ouvre avec un chiffre extrême pour tirer toute la discussion vers lui.",
+      "parade": "Prépare ton propre chiffre avant la réunion. Recadre un ancrage absurde et pose ta propre ancre justifiée.",
+      "exemple": "L'acheteur annonce « On pensait à 2 000 € » pour une prestation à 5 000 € : la suite tourne autour de 2 000 €."
+    },
+    {
+      "id": "bia-02",
+      "type": "biais",
+      "nom": "Aversion à la perte",
+      "definition": "Perdre quelque chose fait environ deux fois plus mal que gagner la même chose ne fait plaisir.",
+      "enNego": "On présente ton choix comme une perte : « Vous allez perdre cette remise si vous ne signez pas. »",
+      "parade": "Reformule en gains et en pertes pour voir la décision sous les deux angles. Compare toujours à ta BATNA.",
+      "exemple": "« Sans ce contrat, vous perdez 30 % de visibilité » frappe plus fort que « Avec ce contrat, vous gagnez 30 % »."
+    },
+    {
+      "id": "bia-03",
+      "type": "biais",
+      "nom": "Effet de cadrage",
+      "definition": "La même information, présentée différemment, entraîne des décisions différentes.",
+      "enNego": "L'autre choisit le cadre qui l'arrange : « seulement 3 € par jour » plutôt que « 1 095 € par an ».",
+      "parade": "Recalcule les chiffres dans un cadre neutre (total, par an, par unité) avant de décider.",
+      "exemple": "« 90 % de satisfaction » et « 10 % de mécontents » décrivent la même chose, mais ne font pas le même effet."
+    },
+    {
+      "id": "bia-04",
+      "type": "biais",
+      "nom": "Réciprocité",
+      "definition": "Quand on reçoit quelque chose, on se sent obligé de rendre la pareille.",
+      "enNego": "Un petit cadeau ou une petite concession au début te pousse à concéder davantage ensuite.",
+      "parade": "Accepte le geste, mais évalue chaque concession sur le fond. Une faveur n'oblige pas à un accord.",
+      "exemple": "Le fournisseur t'offre le café et une démo gratuite, puis demande un engagement d'un an."
+    },
+    {
+      "id": "bia-05",
+      "type": "biais",
+      "nom": "Engagement et cohérence (pied dans la porte)",
+      "definition": "Après avoir dit oui à une petite demande, on a tendance à accepter une demande plus grande pour rester cohérent.",
+      "enNego": "On t'obtient d'abord de petits « oui », puis on enchaîne sur la vraie demande.",
+      "parade": "Évalue chaque demande séparément. Tu as le droit de dire oui à l'une et non à la suivante.",
+      "exemple": "« Vous êtes d'accord que la qualité compte ? » « Oui. » « Alors vous prendrez la version premium. »"
+    },
+    {
+      "id": "bia-06",
+      "type": "biais",
+      "nom": "Porte au nez",
+      "definition": "Après avoir refusé une demande excessive, on accepte plus facilement une demande plus raisonnable.",
+      "enNego": "L'autre demande d'abord beaucoup trop, s'attend à un refus, puis « recule » vers ce qu'il voulait vraiment.",
+      "parade": "Juge la deuxième demande pour elle-même, sans la comparer à la première.",
+      "exemple": "« Pouvez-vous financer tout le gala ? » « Non. » « Alors juste le cocktail ? » « D'accord. »"
+    },
+    {
+      "id": "bia-07",
+      "type": "biais",
+      "nom": "Effet de contraste et leurre",
+      "definition": "On juge une option en la comparant aux autres. Une option volontairement moins intéressante (le leurre) rend une autre plus attractive.",
+      "enNego": "On ajoute une offre peu intéressante pour pousser vers l'offre visée.",
+      "parade": "Repère l'option qui ne sert à rien. Demande-toi ce que tu choisirais si elle n'existait pas.",
+      "exemple": "Formule à 50 €, formule à 95 €, formule à 100 € avec beaucoup plus d'options : la troisième semble une affaire."
+    },
+    {
+      "id": "bia-08",
+      "type": "biais",
+      "nom": "Rareté",
+      "definition": "Ce qui est rare ou limité dans le temps paraît plus précieux.",
+      "enNego": "« Il ne reste que deux places » ou « offre valable jusqu'à ce soir » pour te faire décider vite.",
+      "parade": "Vérifie si la rareté est réelle. Demande-toi si tu voudrais l'offre sans la pression du délai.",
+      "exemple": "« Plus que trois stands disponibles pour le salon », alors qu'il en reste quinze."
+    },
+    {
+      "id": "bia-09",
+      "type": "biais",
+      "nom": "Preuve sociale",
+      "definition": "On a tendance à faire comme les autres, surtout quand on hésite.",
+      "enNego": "« Tous vos concurrents ont déjà signé. »",
+      "parade": "Demande des exemples vérifiables. Ce qui convient aux autres ne convient pas forcément à ta situation.",
+      "exemple": "« 80 % des écoles de la région utilisent déjà notre solution. »"
+    },
+    {
+      "id": "bia-10",
+      "type": "biais",
+      "nom": "Autorité",
+      "definition": "On accorde plus de crédit à une personne qui a un titre, un uniforme ou un statut.",
+      "enNego": "L'autre fait intervenir un directeur ou un expert pour impressionner.",
+      "parade": "Juge l'argument, pas le titre de la personne qui le porte.",
+      "exemple": "« Notre directeur technique confirme que c'est impossible à moins de 10 000 €. »"
+    },
+    {
+      "id": "bia-11",
+      "type": "biais",
+      "nom": "Biais de confirmation",
+      "definition": "On cherche et on retient surtout les informations qui confirment ce qu'on pense déjà.",
+      "enNego": "Tu ne vois que les signaux qui vont dans le sens de ton hypothèse sur l'autre partie.",
+      "parade": "Cherche activement les indices qui contredisent ton idée. Demande-toi : « Qu'est-ce qui me prouverait que j'ai tort ? »",
+      "exemple": "Tu crois dur comme fer que le client veut un prix bas, et tu ne remarques pas qu'il parle surtout de délais."
+    },
+    {
+      "id": "bia-12",
+      "type": "biais",
+      "nom": "Dévaluation réactive",
+      "definition": "On rejette une proposition simplement parce qu'elle vient de l'autre camp.",
+      "enNego": "Une bonne idée est refusée parce qu'elle vient de toi, ou tu refuses une bonne idée de l'autre.",
+      "parade": "Évalue l'idée sur le fond. Côté offensif, fais en sorte que l'autre propose lui-même la solution grâce à tes questions.",
+      "exemple": "Le client refuse ton planning, puis propose quasiment le même une semaine plus tard."
+    },
+    {
+      "id": "bia-13",
+      "type": "biais",
+      "nom": "Coûts irrécupérables",
+      "definition": "On continue un projet parce qu'on y a déjà investi du temps ou de l'argent, même s'il n'est plus intéressant.",
+      "enNego": "Après des semaines de discussion, tu acceptes un mauvais accord pour ne pas avoir « perdu ton temps ».",
+      "parade": "Décide en regardant l'avenir uniquement : cet accord est-il meilleur que ta BATNA aujourd'hui ?",
+      "exemple": "« On négocie depuis deux mois, on ne va pas tout arrêter maintenant. »"
+    },
+    {
+      "id": "bia-14",
+      "type": "biais",
+      "nom": "Excès de confiance",
+      "definition": "On surestime ses chances de réussite et la qualité de ses propres jugements.",
+      "enNego": "Tu crois que l'autre n'a pas d'alternative, tu ne prépares pas assez et tu ouvres trop haut.",
+      "parade": "Prépare toujours ta BATNA et estime celle de l'autre. Fais relire ta stratégie par quelqu'un.",
+      "exemple": "Tu tiens pour acquis que le sponsor va dire oui, et tu n'as contacté aucune autre entreprise."
+    },
+    {
+      "id": "tac-15",
+      "type": "tactique",
+      "nom": "Gentil et méchant flic",
+      "definition": "Deux interlocuteurs jouent des rôles opposés : l'un est dur, l'autre semble de ton côté.",
+      "enNego": "Le « méchant » fait pression, puis le « gentil » propose un compromis qui l'arrange en réalité.",
+      "parade": "Nomme la tactique calmement si besoin. Traite les deux comme une seule partie et ramène la discussion aux critères.",
+      "exemple": "Le directeur refuse tout et sort ; son adjoint te dit : « Si vous faites 15 %, je peux le convaincre. »"
+    },
+    {
+      "id": "tac-16",
+      "type": "tactique",
+      "nom": "Grignotage",
+      "definition": "Une fois l'accord presque conclu, l'autre demande encore une petite chose en plus.",
+      "enNego": "« Ah, et vous incluez la livraison, bien sûr ? » au moment de signer.",
+      "parade": "Chaque ajout a un prix : « Avec plaisir, et dans ce cas, … ». Utilise le « si… alors… ».",
+      "exemple": "Après accord sur le prix, le client demande une journée de formation gratuite."
+    },
+    {
+      "id": "tac-17",
+      "type": "tactique",
+      "nom": "Autorité limitée",
+      "definition": "L'autre prétend ne pas pouvoir décider et devoir en référer à quelqu'un.",
+      "enNego": "Il obtient tes concessions, puis revient avec de nouvelles demandes « de sa hiérarchie ».",
+      "parade": "Vérifie dès le début qui décide. Garde tes concessions conditionnelles jusqu'à la validation finale.",
+      "exemple": "« Je dois valider avec ma direction », puis « Elle veut 5 % de plus »."
+    },
+    {
+      "id": "tac-18",
+      "type": "tactique",
+      "nom": "Sursaut",
+      "definition": "L'autre réagit avec une surprise exagérée à ton offre.",
+      "enNego": "Il cherche à te faire douter de ton prix pour que tu baisses tout de suite.",
+      "parade": "Ne bouge pas. Laisse un silence, puis rappelle la justification de ton prix.",
+      "exemple": "« 4 850 € ?! Vous êtes sérieux ? »"
+    },
+    {
+      "id": "tac-19",
+      "type": "tactique",
+      "nom": "Fausse urgence",
+      "definition": "L'autre invente une date limite pour te pousser à décider vite.",
+      "enNego": "Sous la pression du temps, tu concèdes plus et tu vérifies moins.",
+      "parade": "Demande ce qui justifie ce délai. Une bonne affaire résiste souvent à un jour de réflexion.",
+      "exemple": "« Si vous ne signez pas aujourd'hui, l'offre disparaît. »"
+    },
+    {
+      "id": "tac-20",
+      "type": "tactique",
+      "nom": "Silence",
+      "definition": "L'autre se tait après ton offre ou ton argument.",
+      "enNego": "Le silence met mal à l'aise : beaucoup de gens comblent le vide en faisant une concession.",
+      "parade": "Supporte le silence. Tu peux aussi l'utiliser toi-même après avoir fait ton offre.",
+      "exemple": "Tu annonces ton prix, l'acheteur ne dit rien, et tu ajoutes : « Bon, je peux faire un effort »… sans qu'il ait rien demandé."
+    }
+  ]
+}

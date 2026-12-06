@@ -1,0 +1,392 @@
+{
+  "parcours": "registre",
+  "unites": [
+    {
+      "id": "reg-01",
+      "titre": "Les 3 registres",
+      "resume": "Familier, courant, soutenu : garder le « ne », « nous » plutôt que « on ».",
+      "cartes": [
+        {
+          "titre": "Familier, courant, soutenu",
+          "texte": "Le registre familier se parle entre amis : « T'es dispo ? ». Le courant convient à presque tout : « Tu es disponible ? ». Le soutenu est soigné, pour l'écrit formel ou un discours : « Seriez-vous disponible ? ». En contexte pro, vise le courant soigné, et monte au soutenu à l'écrit officiel.",
+          "exemple": "Familier : « J'ai pas capté. » Courant : « Je n'ai pas compris. » Soutenu : « Je n'ai pas saisi votre propos. »"
+        },
+        {
+          "titre": "Trois réflexes immédiats",
+          "texte": "Garde le « ne » de la négation : « je ne sais pas », pas « je sais pas ». Préfère « nous » à « on » quand tu parles au nom d'une équipe. Évite les apocopes, ces mots coupés : dispo, resto, appart, perso, ciné.",
+          "exemple": "« On sait pas si on est dispo » devient « Nous ne savons pas encore si nous serons disponibles. »"
+        }
+      ],
+      "questions": [
+        {
+          "id": "reg-01-q1",
+          "type": "qcm",
+          "enonce": "Quelle phrase est au registre soutenu ?",
+          "options": [
+            "Je ne suis pas en mesure de vous répondre.",
+            "Je peux pas te répondre.",
+            "Je ne peux pas te répondre.",
+            "J'sais pas trop."
+          ],
+          "bonne": 0,
+          "explication": "« Être en mesure de » et le vouvoiement relèvent du registre soutenu. La troisième phrase est au registre courant."
+        },
+        {
+          "id": "reg-01-q2",
+          "type": "vrai-faux",
+          "enonce": "« Je sais pas » est acceptable dans un mail professionnel.",
+          "reponse": false,
+          "explication": "À l'écrit pro, la négation est complète : « Je ne sais pas ». L'oubli du « ne » est une marque du registre familier."
+        },
+        {
+          "id": "reg-01-q3",
+          "type": "qcm",
+          "enonce": "Lequel de ces mots est une apocope à éviter dans un mail ?",
+          "options": [
+            "Dispo",
+            "Disponible",
+            "Rendez-vous",
+            "Réunion"
+          ],
+          "bonne": 0,
+          "explication": "Une apocope est un mot dont on a coupé la fin : « dispo » pour « disponible »."
+        },
+        {
+          "id": "reg-01-q4",
+          "type": "qcm",
+          "enonce": "Au nom de l'équipe, dans un compte rendu, tu écris…",
+          "options": [
+            "Nous avons validé le devis.",
+            "On a validé le devis.",
+            "On valide le devis, quoi.",
+            "Le devis, c'est validé."
+          ],
+          "bonne": 0,
+          "explication": "« Nous » est plus soigné que « on » quand tu parles au nom d'un groupe."
+        },
+        {
+          "id": "reg-01-q5",
+          "type": "libre",
+          "enonce": "Passe au registre courant soigné : « Le resto c'est booké, on sait pas encore qui vient. »",
+          "modele": "« Le restaurant est réservé ; nous ne savons pas encore qui sera présent. »",
+          "criteres": [
+            "« Restaurant » au lieu de « resto »",
+            "« Réservé » au lieu de « booké »",
+            "La négation complète avec « ne »",
+            "« Nous » au lieu de « on »"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reg-02",
+      "titre": "Verbes précis",
+      "resume": "Remplacer faire, dire, mettre, avoir, il y a, chose.",
+      "cartes": [
+        {
+          "titre": "Les verbes passe-partout",
+          "texte": "Faire, dire, mettre, avoir, il y a : ces verbes conviennent partout, donc ils ne disent rien de précis. Un verbe précis rend ta phrase plus courte et plus pro. Demande-toi : qu'est-ce qui se passe exactement ?",
+          "exemple": "« Faire un rapport » : rédiger. « Faire un projet » : mener. « Faire une réunion » : animer. « Mettre en place une règle » : instaurer."
+        },
+        {
+          "titre": "Remplacer « il y a » et « chose »",
+          "texte": "« Il y a » alourdit la phrase : cherche le vrai sujet et le vrai verbe. « Chose » est vague : nomme précisément ce dont tu parles (point, élément, sujet, difficulté, question).",
+          "exemple": "« Il y a eu une baisse des ventes » devient « Les ventes ont baissé ». « Une chose importante » devient « Un point essentiel »."
+        }
+      ],
+      "questions": [
+        {
+          "id": "reg-02-q1",
+          "type": "qcm",
+          "enonce": "« Faire un rapport » : quel verbe est le plus précis ?",
+          "options": [
+            "Rédiger",
+            "Réaliser",
+            "Mettre",
+            "Avoir"
+          ],
+          "bonne": 0,
+          "explication": "On rédige un rapport. « Réaliser » reste vague pour un écrit."
+        },
+        {
+          "id": "reg-02-q2",
+          "type": "qcm",
+          "enonce": "« Le bureau a dit oui au budget. » Quel verbe est le plus pro ?",
+          "options": [
+            "Approuver",
+            "Faire",
+            "Mettre",
+            "Avoir"
+          ],
+          "bonne": 0,
+          "explication": "« Le bureau a approuvé le budget » : approuver signifie donner son accord officiel."
+        },
+        {
+          "id": "reg-02-q3",
+          "type": "qcm",
+          "enonce": "« Il y a eu une hausse des inscriptions. » La meilleure reformulation :",
+          "options": [
+            "Les inscriptions ont augmenté.",
+            "Il y a eu des inscriptions en hausse.",
+            "Une chose en hausse : les inscriptions.",
+            "On a fait une hausse des inscriptions."
+          ],
+          "bonne": 0,
+          "explication": "On remplace « il y a » par le vrai sujet (les inscriptions) et le vrai verbe (augmenter)."
+        },
+        {
+          "id": "reg-02-q4",
+          "type": "vrai-faux",
+          "enonce": "« Nous avons constaté un retard » est plus précis que « Nous avons vu qu'il y avait un retard ».",
+          "reponse": true,
+          "explication": "« Constater » dit exactement l'action (observer un fait) et supprime « il y avait »."
+        },
+        {
+          "id": "reg-02-q5",
+          "type": "libre",
+          "enonce": "Réécris avec des verbes précis : « On a fait une réunion pour dire les choses à faire et mettre en place un planning. »",
+          "modele": "« Nous avons animé une réunion pour répartir les tâches et établir un planning. »",
+          "criteres": [
+            "Un verbe précis pour la réunion (animer, organiser)",
+            "« Les choses à faire » remplacé par « les tâches »",
+            "« Mettre en place » remplacé (établir, instaurer)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reg-03",
+      "titre": "Fautes qui coûtent cher",
+      "resume": "Pallier, se rappeler, bien que, à la suite de, pléonasmes.",
+      "cartes": [
+        {
+          "titre": "Les constructions piégeuses",
+          "texte": "On pallie un problème, sans « à » : « pallier un manque ». On se rappelle quelque chose, mais on se souvient de quelque chose. On écrit « bien que » suivi du subjonctif ; « malgré que » est à éviter. On écrit « à la suite de » plutôt que « suite à » dans un écrit soigné.",
+          "exemple": "« Pour pallier le manque de bénévoles… » / « Je me rappelle votre demande. » / « Bien que le budget soit serré… » / « À la suite de notre échange… »"
+        },
+        {
+          "titre": "Résoudre et les pléonasmes",
+          "texte": "Préfère « résoudre » à « solutionner », jugé lourd. Un pléonasme répète une idée inutilement : « prévoir à l'avance », « au jour d'aujourd'hui », « collaborer ensemble », « réitérer à nouveau ». Le lecteur exigeant les remarque.",
+          "exemple": "« Nous allons prévoir à l'avance » devient « Nous allons prévoir ». « Au jour d'aujourd'hui » devient « aujourd'hui » ou « à ce jour »."
+        }
+      ],
+      "questions": [
+        {
+          "id": "reg-03-q1",
+          "type": "qcm",
+          "enonce": "Quelle phrase est correcte ?",
+          "options": [
+            "Nous devons pallier le manque de bénévoles.",
+            "Nous devons pallier au manque de bénévoles.",
+            "Nous devons palier au manque de bénévoles.",
+            "Nous devons palier le manque de bénévoles."
+          ],
+          "bonne": 0,
+          "explication": "« Pallier » s'écrit avec deux L et se construit sans « à » : on pallie quelque chose."
+        },
+        {
+          "id": "reg-03-q2",
+          "type": "qcm",
+          "enonce": "Quelle phrase est correcte ?",
+          "options": [
+            "Bien que le délai soit court, nous livrerons.",
+            "Malgré que le délai soit court, nous livrerons.",
+            "Bien que le délai est court, nous livrerons.",
+            "Malgré que le délai est court, nous livrerons."
+          ],
+          "bonne": 0,
+          "explication": "« Bien que » est suivi du subjonctif (soit). « Malgré que » est à éviter : utilise « bien que », ou « malgré » suivi d'un nom (« malgré le délai court »)."
+        },
+        {
+          "id": "reg-03-q3",
+          "type": "vrai-faux",
+          "enonce": "« Je me rappelle de cette réunion » est la forme recommandée.",
+          "reponse": false,
+          "explication": "On se rappelle quelque chose : « Je me rappelle cette réunion ». Avec « de », utilise « se souvenir » : « Je me souviens de cette réunion »."
+        },
+        {
+          "id": "reg-03-q4",
+          "type": "qcm",
+          "enonce": "Laquelle de ces expressions est un pléonasme ?",
+          "options": [
+            "Prévoir à l'avance",
+            "Prévoir un budget",
+            "Anticiper un risque",
+            "Planifier une réunion"
+          ],
+          "bonne": 0,
+          "explication": "Prévoir, c'est déjà envisager à l'avance : « à l'avance » est en trop."
+        },
+        {
+          "id": "reg-03-q5",
+          "type": "libre",
+          "enonce": "Corrige : « Suite à notre réunion, on va solutionner le problème au jour d'aujourd'hui. »",
+          "modele": "« À la suite de notre réunion, nous allons résoudre le problème dès aujourd'hui. »",
+          "criteres": [
+            "« À la suite de » au lieu de « suite à »",
+            "« Résoudre » au lieu de « solutionner »",
+            "Plus de « au jour d'aujourd'hui »",
+            "« Nous » au lieu de « on »"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reg-04",
+      "titre": "Connecteurs logiques",
+      "resume": "En outre, néanmoins, par conséquent… et remplacer « du coup ».",
+      "cartes": [
+        {
+          "titre": "Ajouter, opposer, conclure",
+          "texte": "Les connecteurs montrent la logique entre tes idées. Pour ajouter : en outre, de plus, par ailleurs. Pour nuancer ou opposer : néanmoins, toutefois, en revanche, cependant. Pour une conséquence : par conséquent, dès lors, ainsi, donc. Pour illustrer : notamment, par exemple.",
+          "exemple": "« Le salon a attiré 200 visiteurs. En outre, trois entreprises nous ont recontactés. Toutefois, le coût du stand reste élevé. »"
+        },
+        {
+          "titre": "Remplacer « du coup »",
+          "texte": "« Du coup » est familier et souvent inutile. Demande-toi quel lien tu veux exprimer. Une conséquence : « donc », « par conséquent », « ainsi ». Une simple suite : supprime-le ou commence une nouvelle phrase.",
+          "exemple": "« Le client a annulé, du coup on a libéré la salle » devient « Le client a annulé ; nous avons donc libéré la salle. »"
+        }
+      ],
+      "questions": [
+        {
+          "id": "reg-04-q1",
+          "type": "qcm",
+          "enonce": "Quel connecteur exprime une opposition ?",
+          "options": [
+            "En revanche",
+            "En outre",
+            "Par conséquent",
+            "Notamment"
+          ],
+          "bonne": 0,
+          "explication": "« En revanche » introduit un contraste. « En outre » ajoute, « par conséquent » conclut, « notamment » illustre."
+        },
+        {
+          "id": "reg-04-q2",
+          "type": "qcm",
+          "enonce": "« Le budget est serré. ___, nous maintenons l'événement. » Quel connecteur ?",
+          "options": [
+            "Néanmoins",
+            "Par conséquent",
+            "En outre",
+            "Dès lors"
+          ],
+          "bonne": 0,
+          "explication": "On maintient l'événement malgré le budget : c'est une concession, donc « néanmoins » (ou « toutefois »)."
+        },
+        {
+          "id": "reg-04-q3",
+          "type": "qcm",
+          "enonce": "« Les inscriptions sont closes. ___, aucune place ne sera ajoutée. » Quel connecteur ?",
+          "options": [
+            "Par conséquent",
+            "Néanmoins",
+            "En revanche",
+            "Notamment"
+          ],
+          "bonne": 0,
+          "explication": "La seconde phrase découle de la première : c'est une conséquence."
+        },
+        {
+          "id": "reg-04-q4",
+          "type": "vrai-faux",
+          "enonce": "« Notamment » sert à introduire un exemple parmi d'autres.",
+          "reponse": true,
+          "explication": "« Notamment » met en avant un ou plusieurs éléments d'un ensemble : « plusieurs partenaires, notamment deux PME locales »."
+        },
+        {
+          "id": "reg-04-q5",
+          "type": "libre",
+          "enonce": "Remplace « du coup » : « Le traiteur s'est désisté, du coup on cherche une solution. »",
+          "modele": "« Le traiteur s'est désisté ; nous cherchons donc une solution. »",
+          "criteres": [
+            "« Du coup » remplacé par un connecteur de conséquence (donc, par conséquent)",
+            "« Nous » au lieu de « on »"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reg-05",
+      "titre": "Formules pro",
+      "resume": "Relancer, refuser avec élégance, demander un délai, conclure un mail.",
+      "cartes": [
+        {
+          "titre": "Relancer sans agacer",
+          "texte": "Une relance rappelle le contexte, reste courtoise et propose une action simple. Évite « Je n'ai pas eu de réponse » qui sonne comme un reproche. Préfère « Je me permets de revenir vers vous au sujet de… ».",
+          "exemple": "« Bonjour Madame Martin, je me permets de revenir vers vous au sujet de notre proposition de partenariat envoyée le 12 mars. Seriez-vous disponible pour un échange de 15 minutes cette semaine ? »"
+        },
+        {
+          "titre": "Refuser et demander un délai",
+          "texte": "Pour refuser : remercie, refuse clairement, puis ouvre une porte. Pour un délai : demande-le avant l'échéance, donne une raison courte et une nouvelle date précise.",
+          "exemple": "Refus : « Je vous remercie pour votre proposition. Je ne suis malheureusement pas en mesure de l'accepter, mais j'en reparlerais volontiers au prochain semestre. » Délai : « Serait-il possible de vous transmettre le dossier vendredi plutôt que mercredi ? »"
+        },
+        {
+          "titre": "Conclure un mail",
+          "texte": "Adapte la formule au degré de formalité. Pour un échange courant : « Cordialement » ou « Bien cordialement ». Pour un premier contact ou un échange officiel : « Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées. » Évite « Cdlt » et les abréviations.",
+          "exemple": "« Je reste à votre disposition pour tout complément d'information. Bien cordialement, Sam »"
+        }
+      ],
+      "questions": [
+        {
+          "id": "reg-05-q1",
+          "type": "qcm",
+          "enonce": "Quelle relance est la plus pro ?",
+          "options": [
+            "Je me permets de revenir vers vous au sujet de mon devis du 3 mars.",
+            "Je n'ai toujours pas eu de réponse à mon devis.",
+            "Vous avez vu mon devis ?",
+            "Petit up sur mon devis !"
+          ],
+          "bonne": 0,
+          "explication": "Elle rappelle le contexte sans reproche. Les autres sonnent comme un reproche ou sont trop familières."
+        },
+        {
+          "id": "reg-05-q2",
+          "type": "vrai-faux",
+          "enonce": "« Cdlt » est une formule de fin acceptable dans un mail professionnel.",
+          "reponse": false,
+          "explication": "Les abréviations font négligé. Écris « Cordialement » en entier."
+        },
+        {
+          "id": "reg-05-q3",
+          "type": "qcm",
+          "enonce": "Pour demander un délai, le plus efficace est de…",
+          "options": [
+            "Le demander avant l'échéance, avec une nouvelle date précise",
+            "Attendre l'échéance puis s'excuser",
+            "Ne rien dire et rendre en retard",
+            "Demander « un peu plus de temps » sans date"
+          ],
+          "bonne": 0,
+          "explication": "Prévenir à l'avance et proposer une date précise rassure ton interlocuteur."
+        },
+        {
+          "id": "reg-05-q4",
+          "type": "qcm",
+          "enonce": "Un refus élégant contient…",
+          "options": [
+            "Un remerciement, un refus clair et une ouverture",
+            "Une longue justification",
+            "Un refus sans formule de politesse",
+            "Un « peut-être » pour ne pas froisser"
+          ],
+          "bonne": 0,
+          "explication": "Le refus doit être clair ; le remerciement et l'ouverture préservent la relation."
+        },
+        {
+          "id": "reg-05-q5",
+          "type": "libre",
+          "enonce": "Écris une relance courte à une entreprise qui n'a pas répondu à ta proposition de sponsoring pour le gala.",
+          "modele": "« Bonjour Monsieur Durand, je me permets de revenir vers vous au sujet de notre proposition de partenariat pour le gala du 15 mai. Seriez-vous disponible pour un court échange téléphonique cette semaine ? Bien cordialement, Sam »",
+          "criteres": [
+            "Le rappel du contexte (quoi, quand)",
+            "Aucun reproche",
+            "Une action simple proposée",
+            "Une formule de fin correcte"
+          ]
+        }
+      ]
+    }
+  ]
+}

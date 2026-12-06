@@ -1,0 +1,481 @@
+{
+  "parcours": "negociation",
+  "unites": [
+    {
+      "id": "neg-01",
+      "titre": "Négociation raisonnée",
+      "resume": "Intérêts plutôt que positions (Fisher et Ury).",
+      "cartes": [
+        {
+          "titre": "La méthode de Harvard",
+          "texte": "Roger Fisher et William Ury, du programme de négociation de Harvard, proposent quatre principes. Séparer les personnes du problème. Se concentrer sur les intérêts, pas sur les positions. Inventer des options à gains mutuels. Utiliser des critères objectifs.",
+          "exemple": "Un client exige une remise. Tu ne le prends pas personnellement (personnes) ; tu cherches pourquoi il la veut (intérêts) ; tu proposes plusieurs formules (options) ; tu t'appuies sur les prix du marché (critères)."
+        },
+        {
+          "titre": "Positions et intérêts",
+          "texte": "La position, c'est ce que l'autre demande. L'intérêt, c'est pourquoi il le demande. Deux positions opposées cachent souvent des intérêts compatibles. Pour trouver l'intérêt, demande : « Qu'est-ce qui est important pour vous dans ce point ? »",
+          "exemple": "Position : « Je veux 15 % de remise. » Intérêt : rester dans son budget trimestriel. Solution possible : payer en deux fois, sans remise."
+        }
+      ],
+      "questions": [
+        {
+          "id": "neg-01-q1",
+          "type": "qcm",
+          "enonce": "« Je veux être livré lundi. » C'est…",
+          "options": [
+            "Une position",
+            "Un intérêt",
+            "Un critère objectif",
+            "Une option"
+          ],
+          "bonne": 0,
+          "explication": "C'est ce que l'autre demande. L'intérêt serait la raison : par exemple, ouvrir son magasin mardi."
+        },
+        {
+          "id": "neg-01-q2",
+          "type": "qcm",
+          "enonce": "Lequel est un critère objectif ?",
+          "options": [
+            "Le prix moyen constaté sur le marché",
+            "Ce que je ressens comme juste",
+            "Le prix qui m'arrange",
+            "La première offre de l'autre"
+          ],
+          "bonne": 0,
+          "explication": "Un critère objectif est indépendant de la volonté des deux parties : prix de marché, norme, barème."
+        },
+        {
+          "id": "neg-01-q3",
+          "type": "vrai-faux",
+          "enonce": "Séparer les personnes du problème signifie ignorer les émotions de l'autre.",
+          "reponse": false,
+          "explication": "Au contraire : on reconnaît les émotions et on soigne la relation, tout en restant ferme sur le fond."
+        },
+        {
+          "id": "neg-01-q4",
+          "type": "qcm",
+          "enonce": "Pour découvrir l'intérêt derrière une position, tu demandes…",
+          "options": [
+            "« Qu'est-ce qui est important pour vous dans ce point ? »",
+            "« Pourquoi êtes-vous si exigeant ? »",
+            "« C'est votre dernier mot ? »",
+            "« Vous plaisantez ? »"
+          ],
+          "bonne": 0,
+          "explication": "Une question ouverte et neutre fait parler l'autre de ses vraies motivations."
+        },
+        {
+          "id": "neg-01-q5",
+          "type": "libre",
+          "enonce": "Un acheteur exige une livraison en 48 h, impossible pour toi. Propose une option à gains mutuels.",
+          "modele": "« Je ne peux pas tout livrer en 48 h, mais je peux vous envoyer dès demain les 20 % les plus urgents, et le reste en fin de semaine. Est-ce que ça vous permettrait de démarrer ? »",
+          "criteres": [
+            "Tu cherches l'intérêt (démarrer vite)",
+            "Une option nouvelle, pas un simple oui ou non",
+            "Une question pour valider"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neg-02",
+      "titre": "Préparer",
+      "resume": "BATNA, prix plancher, objectif, ZOPA.",
+      "cartes": [
+        {
+          "titre": "La BATNA",
+          "texte": "La BATNA (en français MESORE : meilleure solution de rechange) est ce que tu feras si la négociation échoue. Plus elle est bonne, plus ta position est forte : tu peux dire non. Prépare-la toujours avant de négocier, et essaie d'estimer celle de l'autre.",
+          "exemple": "Tu vends un stand pour le salon de l'asso. Ta BATNA : un autre exposant intéressé à 600 €. Tu ne descendras donc pas sous 600 €."
+        },
+        {
+          "titre": "Prix plancher et objectif",
+          "texte": "Ton prix plancher (prix de réserve) est la limite en dessous de laquelle tu refuses : il découle de ta BATNA. Ton objectif est le résultat ambitieux mais défendable que tu vises. Fixe les deux avant d'entrer dans la pièce.",
+          "exemple": "Plancher : 600 €. Objectif : 850 €, justifié par le nombre de visiteurs attendus."
+        },
+        {
+          "titre": "La ZOPA",
+          "texte": "La ZOPA (zone d'accord possible) est l'intervalle entre ton prix plancher et le prix maximum de l'autre. Si ton plancher est à 600 € et que l'autre peut payer jusqu'à 900 €, la ZOPA va de 600 à 900 €. Si son maximum est inférieur à ton plancher, il n'y a pas de ZOPA : pas d'accord possible.",
+          "exemple": "Plancher vendeur 600 €, maximum acheteur 900 € : ZOPA de 600 à 900 €, soit 300 € à se partager."
+        }
+      ],
+      "questions": [
+        {
+          "id": "neg-02-q1",
+          "type": "qcm",
+          "enonce": "Que désigne la BATNA ?",
+          "options": [
+            "Ta meilleure solution si la négociation échoue",
+            "Ton prix idéal",
+            "La première offre de l'autre",
+            "Le prix moyen du marché"
+          ],
+          "bonne": 0,
+          "explication": "BATNA : Best Alternative To a Negotiated Agreement, ta meilleure option de rechange."
+        },
+        {
+          "id": "neg-02-q2",
+          "type": "qcm",
+          "enonce": "Ton prix plancher est 800 €. L'acheteur peut payer au maximum 1 100 €. Quelle est la ZOPA ?",
+          "options": [
+            "De 800 à 1 100 €",
+            "De 0 à 800 €",
+            "Au-dessus de 1 100 €",
+            "Il n'y a pas de ZOPA"
+          ],
+          "bonne": 0,
+          "explication": "La ZOPA va de ton plancher (800 €) au maximum de l'acheteur (1 100 €), soit 300 € de marge."
+        },
+        {
+          "id": "neg-02-q3",
+          "type": "qcm",
+          "enonce": "Ton plancher est 1 000 €. L'acheteur ne peut pas dépasser 900 €. Que conclure ?",
+          "options": [
+            "Il n'y a pas de ZOPA : aucun accord possible à ces conditions",
+            "La ZOPA va de 900 à 1 000 €",
+            "Il faut accepter 900 €",
+            "La ZOPA est de 100 €"
+          ],
+          "bonne": 0,
+          "explication": "Le maximum de l'acheteur est inférieur à ton plancher. Sans changer les conditions (volume, durée…), pas d'accord."
+        },
+        {
+          "id": "neg-02-q4",
+          "type": "vrai-faux",
+          "enonce": "Améliorer ta BATNA avant de négocier renforce ta position.",
+          "reponse": true,
+          "explication": "Plus ton alternative est bonne, plus tu peux refuser un mauvais accord, et l'autre le sent."
+        },
+        {
+          "id": "neg-02-q5",
+          "type": "libre",
+          "enonce": "Tu vends une prestation photo pour un événement. Un autre client te propose déjà 500 €. Ton objectif est 750 €. Donne ta BATNA, ton plancher et ton objectif.",
+          "modele": "BATNA : la prestation pour l'autre client à 500 €. Plancher : 500 € (en dessous, mieux vaut accepter l'autre client). Objectif : 750 €, justifié par ton portfolio et la durée de l'événement.",
+          "criteres": [
+            "La BATNA est l'offre alternative",
+            "Le plancher découle de la BATNA",
+            "Un objectif plus haut et justifié"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neg-03",
+      "titre": "Ancrage et première offre",
+      "resume": "Ouvrir avec un chiffre précis et justifié.",
+      "cartes": [
+        {
+          "titre": "L'effet d'ancrage",
+          "texte": "Le premier chiffre posé sur la table sert de point de référence pour toute la suite : c'est l'ancrage. Faire la première offre est souvent un avantage, à condition de connaître le marché. Si tu ne le connais pas, laisse l'autre commencer.",
+          "exemple": "Tu annonces 1 200 € pour l'organisation d'une soirée. Même si l'acheteur négocie, la discussion tournera autour de 1 200 €, pas de 600 €."
+        },
+        {
+          "titre": "Un chiffre précis et justifié",
+          "texte": "Une offre précise (4 850 €) paraît calculée, donc plus solide qu'un chiffre rond (5 000 €), et l'autre la négocie moins. Justifie toujours ton chiffre : coûts, temps passé, prix de référence.",
+          "exemple": "« Notre proposition est de 4 850 € : 3 jours de préparation, 2 techniciens et la location du matériel son. »"
+        },
+        {
+          "titre": "Contrer un ancrage extrême",
+          "texte": "Si l'autre ouvre avec un chiffre absurde, ne contre-propose pas juste à côté : tu validerais son ancre. Recadre calmement (« Ce montant est loin des prix du marché »), ramène la discussion sur des critères objectifs, puis pose ta propre ancre justifiée.",
+          "exemple": "L'acheteur propose 1 500 € pour une prestation à 5 000 €. « Ce chiffre ne correspond pas à ce type de prestation. Regardons ensemble ce qu'elle comprend. »"
+        }
+      ],
+      "questions": [
+        {
+          "id": "neg-03-q1",
+          "type": "qcm",
+          "enonce": "Quelle première offre est la plus efficace ?",
+          "options": [
+            "4 850 €, détail des coûts à l'appui",
+            "Environ 5 000 €",
+            "Entre 4 000 et 6 000 €",
+            "« Faites-moi une offre »"
+          ],
+          "bonne": 0,
+          "explication": "Un chiffre précis et justifié paraît calculé. Une fourchette invite l'autre à prendre le bas."
+        },
+        {
+          "id": "neg-03-q2",
+          "type": "vrai-faux",
+          "enonce": "Face à une offre absurdement basse, il faut répondre tout de suite par un chiffre juste un peu au-dessus.",
+          "reponse": false,
+          "explication": "Contre-proposer près de l'ancre la valide. Recadre d'abord, puis pose ta propre ancre justifiée."
+        },
+        {
+          "id": "neg-03-q3",
+          "type": "qcm",
+          "enonce": "Quand vaut-il mieux laisser l'autre faire la première offre ?",
+          "options": [
+            "Quand tu ne connais pas du tout les prix du marché",
+            "Toujours",
+            "Jamais",
+            "Quand le temps presse"
+          ],
+          "bonne": 0,
+          "explication": "Sans repère, tu risques d'ancrer trop bas. Laisse l'autre se dévoiler, puis réagis."
+        },
+        {
+          "id": "neg-03-q4",
+          "type": "qcm",
+          "enonce": "L'effet d'ancrage, c'est…",
+          "options": [
+            "Le poids du premier chiffre sur toute la négociation",
+            "Le fait de rester ferme sur sa position",
+            "Une technique pour clore la vente",
+            "Le prix final obtenu"
+          ],
+          "bonne": 0,
+          "explication": "Le premier chiffre devient le point de référence autour duquel tout le reste s'organise."
+        },
+        {
+          "id": "neg-03-q5",
+          "type": "libre",
+          "enonce": "Un client te demande ton prix pour animer un atelier de 3 heures. Formule une première offre précise et justifiée.",
+          "modele": "« Je vous propose 690 € : 3 heures d'animation, 2 heures de préparation sur mesure et le support remis aux participants. »",
+          "criteres": [
+            "Un chiffre précis, pas rond",
+            "Une justification concrète",
+            "Pas de fourchette"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neg-04",
+      "titre": "Empathie tactique",
+      "resume": "Miroir, étiquetage, questions calibrées (Chris Voss).",
+      "cartes": [
+        {
+          "titre": "Le miroir et l'étiquetage",
+          "texte": "Chris Voss, ancien négociateur du FBI, recommande deux outils. Le miroir : répéter les un à trois derniers mots de l'autre, sur un ton interrogatif ; il développe de lui-même. L'étiquetage : nommer l'émotion que tu perçois, avec « On dirait que… » ou « J'ai l'impression que… ».",
+          "exemple": "Client : « Votre devis est trop cher pour cette année. » Toi : « Pour cette année ? » Client : « Oui, on a déjà engagé le budget formation… »"
+        },
+        {
+          "titre": "Les questions calibrées",
+          "texte": "Une question calibrée commence par « comment » ou « qu'est-ce que ». Elle oblige l'autre à réfléchir à ton problème et lui laisse l'impression d'avoir le contrôle. Évite « pourquoi », qui sonne comme une accusation et met l'autre sur la défensive.",
+          "exemple": "Au lieu de « Pourquoi refusez-vous ? », demande : « Qu'est-ce qui vous empêche d'avancer ? » ou « Comment pourrions-nous rendre cela possible ? »"
+        }
+      ],
+      "questions": [
+        {
+          "id": "neg-04-q1",
+          "type": "qcm",
+          "enonce": "Le client dit : « On a un souci de délai. » Quel est le miroir ?",
+          "options": [
+            "« Un souci de délai ? »",
+            "« Pourquoi un souci ? »",
+            "« Je comprends parfaitement. »",
+            "« Ce n'est pas grave. »"
+          ],
+          "bonne": 0,
+          "explication": "Le miroir répète les derniers mots sur un ton interrogatif, pour inviter l'autre à développer."
+        },
+        {
+          "id": "neg-04-q2",
+          "type": "qcm",
+          "enonce": "Laquelle est une question calibrée ?",
+          "options": [
+            "« Comment pourrions-nous respecter votre budget ? »",
+            "« Pourquoi êtes-vous contre ? »",
+            "« Vous êtes d'accord ? »",
+            "« C'est oui ou non ? »"
+          ],
+          "bonne": 0,
+          "explication": "Elle commence par « comment » et pousse l'autre à chercher une solution avec toi."
+        },
+        {
+          "id": "neg-04-q3",
+          "type": "vrai-faux",
+          "enonce": "Il vaut mieux demander « pourquoi » pour comprendre les motivations de l'autre.",
+          "reponse": false,
+          "explication": "« Pourquoi » met souvent sur la défensive. « Qu'est-ce qui… » ou « Comment… » obtiennent la même information sans accusation."
+        },
+        {
+          "id": "neg-04-q4",
+          "type": "qcm",
+          "enonce": "« On dirait que ce délai vous inquiète. » C'est…",
+          "options": [
+            "Un étiquetage",
+            "Un miroir",
+            "Une question calibrée",
+            "Un ancrage"
+          ],
+          "bonne": 0,
+          "explication": "Tu nommes l'émotion perçue : c'est l'étiquetage."
+        },
+        {
+          "id": "neg-04-q5",
+          "type": "libre",
+          "enonce": "Un client te dit : « Votre concurrent est moins cher. » Réponds avec une question calibrée.",
+          "modele": "« Qu'est-ce qui, dans son offre, vous paraît le plus intéressant ? »",
+          "criteres": [
+            "Commence par « comment » ou « qu'est-ce que »",
+            "Pas de « pourquoi »",
+            "Pas de justification immédiate de ton prix"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neg-05",
+      "titre": "Concessions",
+      "resume": "« Si… alors… », concessions décroissantes, élargir les variables.",
+      "cartes": [
+        {
+          "titre": "Ne jamais concéder gratuitement",
+          "texte": "Chaque concession doit obtenir une contrepartie. Utilise la formule « Si vous…, alors je… » : la condition vient en premier. Une concession gratuite apprend à l'autre qu'il suffit de demander.",
+          "exemple": "« Si vous vous engagez sur deux ans, alors je peux vous accorder 5 % de remise. »"
+        },
+        {
+          "titre": "Des concessions décroissantes",
+          "texte": "Fais des concessions de plus en plus petites : 10 %, puis 5 %, puis 2 %. L'autre comprend que tu approches de ta limite. Des concessions égales ou croissantes lui font croire qu'il reste beaucoup de marge.",
+          "exemple": "Première concession : 100 €. Deuxième : 50 €. Troisième : 20 €. Le message est clair : la marge s'épuise."
+        },
+        {
+          "titre": "Élargir les variables",
+          "texte": "Si tout se joue sur le prix, c'est un bras de fer. Ajoute d'autres variables : durée, volume, délai de paiement, service inclus, formation. Ne coupe pas la poire en deux trop vite : c'est souvent céder la moitié de ta marge sans rien explorer.",
+          "exemple": "Au lieu de baisser le prix, tu proposes un paiement en trois fois et une demi-journée de formation offerte."
+        }
+      ],
+      "questions": [
+        {
+          "id": "neg-05-q1",
+          "type": "qcm",
+          "enonce": "Quelle formule respecte la règle des concessions ?",
+          "options": [
+            "« Si vous signez avant vendredi, alors je vous offre la livraison. »",
+            "« Je vous offre la livraison. »",
+            "« D'accord pour 10 % de moins. »",
+            "« Bon, coupons la poire en deux. »"
+          ],
+          "bonne": 0,
+          "explication": "La concession est conditionnée à une contrepartie : c'est la formule « si… alors… »."
+        },
+        {
+          "id": "neg-05-q2",
+          "type": "qcm",
+          "enonce": "Quelle suite de concessions envoie le meilleur signal ?",
+          "options": [
+            "200 €, puis 100 €, puis 30 €",
+            "100 €, puis 100 €, puis 100 €",
+            "50 €, puis 100 €, puis 200 €",
+            "300 € d'un coup, puis rien"
+          ],
+          "bonne": 0,
+          "explication": "Des concessions décroissantes montrent que tu approches de ta limite."
+        },
+        {
+          "id": "neg-05-q3",
+          "type": "vrai-faux",
+          "enonce": "Couper la poire en deux est toujours la solution la plus équitable.",
+          "reponse": false,
+          "explication": "C'est rapide, mais souvent prématuré : tu cèdes la moitié de l'écart sans explorer d'autres variables."
+        },
+        {
+          "id": "neg-05-q4",
+          "type": "qcm",
+          "enonce": "Laquelle n'est PAS une variable pour élargir la négociation ?",
+          "options": [
+            "Ton humeur du jour",
+            "La durée du contrat",
+            "Le délai de paiement",
+            "Le volume commandé"
+          ],
+          "bonne": 0,
+          "explication": "Durée, délai de paiement et volume sont des variables d'échange. Ton humeur n'en est pas une."
+        },
+        {
+          "id": "neg-05-q5",
+          "type": "libre",
+          "enonce": "Un client demande 10 % de remise. Réponds avec une concession conditionnelle qui élargit les variables.",
+          "modele": "« Si vous passez votre commande pour l'année entière plutôt qu'au trimestre, alors je peux vous accorder 6 % de remise et la livraison offerte. »",
+          "criteres": [
+            "La formule « si… alors… »",
+            "Une contrepartie réelle (volume, durée…)",
+            "Une concession inférieure à la demande"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neg-06",
+      "titre": "Méthodes de vente",
+      "resume": "SONCAS, CAB, SPIN.",
+      "cartes": [
+        {
+          "titre": "SONCAS : les motivations d'achat",
+          "texte": "SONCAS liste six motivations : Sécurité (éviter les risques), Orgueil (être valorisé), Nouveauté (aimer l'innovation), Confort (simplicité), Argent (économiser ou gagner), Sympathie (relation de confiance). Repère la motivation dominante de ton client et adapte tes arguments.",
+          "exemple": "Un client qui demande « Et si ça tombe en panne ? » est motivé par la Sécurité : parle garantie et assistance."
+        },
+        {
+          "titre": "CAB : de la caractéristique au bénéfice",
+          "texte": "Caractéristique : ce qu'est le produit. Avantage : ce qu'il permet. Bénéfice : ce que le client y gagne, lui. Le client achète un bénéfice, pas une caractéristique.",
+          "exemple": "« Notre logiciel est en ligne (C), donc accessible depuis n'importe quel poste (A) : vos commerciaux mettent à jour leurs fiches entre deux rendez-vous, sans repasser au bureau (B). »"
+        },
+        {
+          "titre": "SPIN : questionner avant de vendre",
+          "texte": "Neil Rackham a étudié des milliers d'entretiens de vente et en a tiré SPIN. Situation : comprendre le contexte. Problème : faire émerger les difficultés. Implication : faire mesurer les conséquences du problème. Need-payoff (bénéfice de la solution) : faire dire au client ce qu'une solution lui apporterait.",
+          "exemple": "S : « Comment gérez-vous vos devis ? » P : « Qu'est-ce qui vous prend le plus de temps ? » I : « Combien de devis perdez-vous à cause de ce délai ? » N : « Qu'est-ce que ça changerait de répondre en 24 h ? »"
+        }
+      ],
+      "questions": [
+        {
+          "id": "neg-06-q1",
+          "type": "qcm",
+          "enonce": "Le client dit : « Je veux être sûr que ce soit fiable. » Quelle motivation SONCAS ?",
+          "options": [
+            "Sécurité",
+            "Orgueil",
+            "Nouveauté",
+            "Sympathie"
+          ],
+          "bonne": 0,
+          "explication": "La peur du risque et le besoin de fiabilité relèvent de la Sécurité."
+        },
+        {
+          "id": "neg-06-q2",
+          "type": "qcm",
+          "enonce": "« Vous gagnez deux heures par semaine sur vos relances. » C'est…",
+          "options": [
+            "Un bénéfice",
+            "Une caractéristique",
+            "Un avantage technique",
+            "Une objection"
+          ],
+          "bonne": 0,
+          "explication": "Ça parle de ce que le client gagne, lui : c'est un bénéfice."
+        },
+        {
+          "id": "neg-06-q3",
+          "type": "qcm",
+          "enonce": "« Combien de clients avez-vous perdus à cause de ces retards ? » Quelle étape de SPIN ?",
+          "options": [
+            "Implication",
+            "Situation",
+            "Problème",
+            "Need-payoff"
+          ],
+          "bonne": 0,
+          "explication": "La question fait mesurer les conséquences du problème : c'est l'Implication."
+        },
+        {
+          "id": "neg-06-q4",
+          "type": "vrai-faux",
+          "enonce": "Dans la méthode SPIN, on présente sa solution dès la première question.",
+          "reponse": false,
+          "explication": "SPIN commence par questionner : situation, problème, implication, puis bénéfice attendu. La solution vient après."
+        },
+        {
+          "id": "neg-06-q5",
+          "type": "libre",
+          "enonce": "Transforme cette caractéristique en bénéfice avec CAB : « Notre formation dure 2 heures. »",
+          "modele": "« Notre formation dure 2 heures (C), elle tient donc sur une matinée (A) : vos équipes sont formées sans perdre une journée de production (B). »",
+          "criteres": [
+            "La caractéristique",
+            "L'avantage (ce que ça permet)",
+            "Le bénéfice pour le client"
+          ]
+        }
+      ]
+    }
+  ]
+}
